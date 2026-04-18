@@ -29,7 +29,10 @@
     "radix-ui": "^1.4.3",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
+<<<<<<< HEAD
     "react-icons": "^5.6.0",
+=======
+>>>>>>> 6baebf0b310b2ca9aa9fb97088a6de5546ba90ca
     "react-router-dom": "^7.13.0",
     "tailwind-merge": "^3.4.1",
     "tailwindcss": "^4.1.18",

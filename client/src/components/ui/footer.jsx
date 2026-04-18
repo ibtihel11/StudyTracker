@@ -1,13 +1,21 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+<<<<<<< HEAD
 import { Github, Linkedin, Mail, ArrowUpRight } from 'lucide-react';
+=======
+import { Github, X, Mail, ArrowUpRight } from 'lucide-react';
+>>>>>>> 6baebf0b310b2ca9aa9fb97088a6de5546ba90ca
 
 const Footer = () => {
   return (
     <footer className="relative w-full bg-[#030712] pt-24 pb-12 px-6 md:px-16 overflow-hidden">
+<<<<<<< HEAD
       {/* Decorative background
       
       */}
+=======
+      {/* Decorative background glow to match the Bento theme */}
+>>>>>>> 6baebf0b310b2ca9aa9fb97088a6de5546ba90ca
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-[1px] bg-gradient-to-r from-transparent via-blue-500/50 to-transparent" />
       <div className="absolute top-0 left-1/4 w-64 h-64 bg-blue-600/10 blur-[120px] rounded-full pointer-events-none" />
 
@@ -98,9 +106,15 @@ const Footer = () => {
             <h4 className="text-white font-semibold mb-8 text-xs uppercase tracking-[0.2em] opacity-50">Connect</h4>
             <div className="flex gap-4">
               {[
+<<<<<<< HEAD
                 { Icon: Github, href: 'https://github.com/ibtihel11', label: 'GitHub' },
                 { Icon: Linkedin, href: 'https://linkedin.com/in/ibtihel-yengui/', label: 'Linkedin' },
                 { Icon: Mail, href: 'mailto:ibtihell.yengui@gmail.com', label: 'Email' }
+=======
+                { Icon: Github, href: '#', label: 'GitHub' },
+                { Icon: X, href: '#', label: 'Twitter' },
+                { Icon: Mail, href: '#', label: 'Email' }
+>>>>>>> 6baebf0b310b2ca9aa9fb97088a6de5546ba90ca
               ].map(({ Icon, href, label }) => (
                 <a 
                   key={label}

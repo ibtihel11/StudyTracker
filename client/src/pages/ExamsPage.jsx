@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import React, { useState, useEffect } from 'react';
 import { ExamCard } from '../components/ExamCard';
 import { Plus } from 'lucide-react';
@@ -53,6 +54,56 @@ const ExamsPage = () => {
   };
 
   if (loading) return <div className="p-10 text-white">Loading Exams...</div>;
+=======
+import React, { useState } from 'react';
+import { ExamCard } from '../components/ExamCard'; // Adjust path as needed
+import { Plus } from 'lucide-react';
+
+const ExamsPage = () => {
+  const [exams, setExams] = useState([
+    { 
+      id: "e1", 
+      subject: "Linear Algebra", 
+      date: "2026-03-10", 
+      time: "09:00", 
+      priority: "High", 
+      chapters: [
+        { id: "c1", title: "Vector Spaces", completed: true },
+        { id: "c2", title: "Eigenvalues", completed: false },
+        { id: "c3", title: "Inner Products", completed: false }
+      ] 
+    },
+    { 
+      id: "e2", 
+      subject: "Thermodynamics", 
+      date: "2026-03-25", 
+      time: "14:00", 
+      priority: "Medium", 
+      chapters: [
+        { id: "c4", title: "Laws of Thermo", completed: true },
+        { id: "c5", title: "Entropy", completed: true }
+      ] 
+    }
+  ]);
+
+  const handleToggleChapter = (examId, chapterId) => {
+    setExams(prev => prev.map(exam => {
+      if (exam.id === examId) {
+        return {
+          ...exam,
+          chapters: exam.chapters.map(ch => 
+            ch.id === chapterId ? { ...ch, completed: !ch.completed } : ch
+          )
+        };
+      }
+      return exam;
+    }));
+  };
+
+  const handleDeleteExam = (id) => {
+    setExams(prev => prev.filter(exam => exam.id !== id));
+  };
+>>>>>>> 6baebf0b310b2ca9aa9fb97088a6de5546ba90ca
 
   return (
     <div className="min-h-screen pb-10 px-4 md:px-10 pt-18">
@@ -69,6 +120,7 @@ const ExamsPage = () => {
           </button>
         </header>
 
+<<<<<<< HEAD
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 p-8">
           {items.filter(i => i.type === 'Exam').map(exam => (
             <ExamCard 
@@ -77,6 +129,16 @@ const ExamsPage = () => {
               onToggleTopic={handleToggleTopic}
               onEdit={handleEditExam}
               onDelete={handleDeleteExam}
+=======
+        <div className="grid grid-cols-1 grid-cols-2 gap-6 md:gap-8 items-stretch">
+          {exams.map(exam => (
+            <ExamCard 
+              key={exam.id} 
+              exam={exam} 
+              onDelete={handleDeleteExam}
+              onToggleChapter={handleToggleChapter}
+              onEdit={(exam) => console.log("Editing:", exam.subject)}
+>>>>>>> 6baebf0b310b2ca9aa9fb97088a6de5546ba90ca
             />
           ))}
         </div>

@@ -11,11 +11,19 @@ const MOBILE_BREAKPOINT = 768;
 const cardData = [
   {
     title: 'Academic Calendar',
+<<<<<<< HEAD
+=======
+    description: 'February 2026',
+>>>>>>> 6baebf0b310b2ca9aa9fb97088a6de5546ba90ca
     label: 'Schedule',
     className: 'lg:col-span-2 lg:row-span-2',
   },
   {
     title: 'Upcoming Exams',
+<<<<<<< HEAD
+=======
+    description: '3 exams this week',
+>>>>>>> 6baebf0b310b2ca9aa9fb97088a6de5546ba90ca
     label: 'Urgent',
     className: 'lg:col-span-2 lg:row-span-1',
   },
@@ -26,18 +34,31 @@ const cardData = [
     className: 'lg:col-span-1 lg:row-span-1',
   },
   {
+<<<<<<< HEAD
     title: 'Your Progress',
+=======
+    title: 'Semester Progress',
+    description: '65% completed',
+>>>>>>> 6baebf0b310b2ca9aa9fb97088a6de5546ba90ca
     label: 'Overview',
     // Horizontal span: 2 cols, 1 row
     className: 'lg:col-span-2 lg:row-span-2',
   },
   {
     title: 'Quick Notes',
+<<<<<<< HEAD
+=======
+    description: 'Calculus, Physics II',
+>>>>>>> 6baebf0b310b2ca9aa9fb97088a6de5546ba90ca
     label: 'Resources',
     className: 'lg:col-span-2 lg:row-span-2',
   },
   {
     title: 'Reminders',
+<<<<<<< HEAD
+=======
+    description: 'Submit Lab Report by 11:59 PM',
+>>>>>>> 6baebf0b310b2ca9aa9fb97088a6de5546ba90ca
     label: 'Alerts',
     className: 'lg:col-span-1 lg:row-span-1',
   }
@@ -342,6 +363,7 @@ const MagicBento = ({
   clickEffect = true,
   enableMagnetism = true
 }) => {
+<<<<<<< HEAD
 
   //state and loading here
   
@@ -364,6 +386,8 @@ const MagicBento = ({
   }, []);
 
 
+=======
+>>>>>>> 6baebf0b310b2ca9aa9fb97088a6de5546ba90ca
   const gridRef = useRef(null);
   const [isMobile, setIsMobile] = useState(false);
   useEffect(() => {
@@ -392,6 +416,7 @@ const MagicBento = ({
           const isCalendar = card.title === 'Academic Calendar';
           const isExams = card.title === 'Upcoming Exams';
           const finalClassName = `magic-bento-card ${textAutoHide ? 'magic-bento-card--text-autohide' : ''} ${enableBorderGlow ? 'magic-bento-card--border-glow' : ''} ${card.className || ''}`.trim();
+<<<<<<< HEAD
           const exams = items.filter(i => i.type === 'Exam');
           const assignments = items.filter(i => i.type === 'Assignment');
           const notes = items.filter(i => i.type === 'Note');
@@ -406,6 +431,9 @@ const MagicBento = ({
           const latestNotes = notes
             .sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt))
             .slice(0, 2);
+=======
+
+>>>>>>> 6baebf0b310b2ca9aa9fb97088a6de5546ba90ca
           return (
             <ParticleCard
               key={index}
@@ -431,11 +459,16 @@ const MagicBento = ({
                 <div className="flex-grow flex flex-col">
                   {isCalendar ? (
                     <div className='flex flex-col gap-4'>
+<<<<<<< HEAD
                       <CalendarView items={items}/>
+=======
+                      <CalendarView/>
+>>>>>>> 6baebf0b310b2ca9aa9fb97088a6de5546ba90ca
                     </div>
                   ) 
                   : isExams ? (
                     <ul className="text-sm space-y-2 mt-4 text-slate-400">
+<<<<<<< HEAD
                       {exams.length > 0 ? (
                         exams.slice(0, 3).map(exam => (
                           <li key={exam._id}>
@@ -492,6 +525,15 @@ const MagicBento = ({
                   ) : (
                     <p className="text-slate-400 text-sm mt-4">
                       No data available
+=======
+                      <li>• Math Midterm - Feb 20</li>
+                      <li>• CS Final - Feb 22</li>
+                    </ul>
+                  ) 
+                  : (
+                    <p className="text-slate-400 text-sm mt-4">
+                      {card.description}
+>>>>>>> 6baebf0b310b2ca9aa9fb97088a6de5546ba90ca
                     </p>
                   )}
                 </div>

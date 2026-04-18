@@ -8,6 +8,7 @@ const DashboardPage = () => {
     { name: "D2", description: "Y" },
   ]);
 
+<<<<<<< HEAD
   const fetchItems = async () => {
     try {
         const response = await fetch('http://localhost:5000/api/items');
@@ -25,6 +26,8 @@ const DashboardPage = () => {
   };
 
   window.onload = fetchItems;
+=======
+>>>>>>> 6baebf0b310b2ca9aa9fb97088a6de5546ba90ca
   return (
       <div>
         <div className="max-w-[1400px] mx-auto px-6 mb-8 text-center text-blue-200 pt-18 pb-6">
